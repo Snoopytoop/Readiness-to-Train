@@ -1,0 +1,24 @@
+Readiness to Train Brainstorming
+
+Cross-platform application that shows if an athlete (focus is on endurance athletes) is ready to train based on a 3 light system:
+  - Green => Proceed with planned workout.
+  - Orange => If planned workout is low stress (low intensity and not of a very long duration), proceed as planned. If workout if high stress (high intensity or very long), substitute for a low stress workout
+  - Red => Take a recovery/rest day.
+
+The goal of the application is to improve athletes training consistency by reducing illness, injury and overtraining.
+
+The eventual goal of the application to have 3 inputs which combine together to give a readiness level:
+  - Daily questionnaire to assess the athlete’s subjective feelings. Will assess mood, sleep quality, muscle soreness, energy levels, if they feel sick or injured etc.
+  - Biological markers like resting heart rate, HRV and sleep quality. 
+  - Training data which will automatically be uploaded to the app. Using either heart rate or power/pace data, the application will determine training readiness based on 2 factors:
+    => How stressful the previous days workout was
+    => Their current level of fatigue (similar to TSB in training peaks)
+
+The application will work even if only one of the three inputs is provided, however for optimal use all 3 should be provided.
+
+Eventually, we could add in ML to detect how changes in training affect frequency of illness/injury/high fatigue and give the athlete recommendations on optimal levels of training.
+
+To begin with, the focus will be on developing a mobile application for android (as this will be the most accessible), which provides a daily questionnaire only (daily questionnaire section will be easiest to implement).
+
+
+
